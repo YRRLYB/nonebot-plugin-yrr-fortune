@@ -124,3 +124,9 @@ python -m unittest discover -s tests -v
 ## 许可
 
 本项目基于 [MIT](LICENSE) 协议开源
+
+---
+
+<p align="center">
+  <img src="signature.svg" alt="Yrrlyb Signature" width="200">
+</p>
